@@ -67,46 +67,45 @@
 
 ## 🚀 Project
 
-<table>
-  <tr>
-    <td valign="top">
-      <p align="center"><a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="assets/safepet-logo.png" width="220" alt="SafePet 로고" /></a></p>
-      <h3 align="center">🐾 <a href="https://github.com/kim-seung-yeon-0/SafePet">SafePet</a></h3>
-      <p align="center"><sub>4인 팀 프로젝트 · 2026.10 ~ 2026.12 · <b>팀장 · 주문 / 결제 / 리뷰 담당</b></sub></p>
-      <p align="center"><a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="assets/SafePet-demo.gif" width="720" alt="SafePet 주문·결제·리뷰 시연" /></a></p>
-      <p align="center">반려동물의 알레르기 정보를 등록하면, <b>위험 성분이 든 상품을 장바구니와 주문 단계에서 미리 경고</b>해 주는 안심 펫 쇼핑몰</p>
-      <ul>
-        <li>🛒 주문서 작성 · 주문 생성 · 주문 내역과 상세 · 사유를 고르는 주문 취소</li>
-        <li>💳 <b>카카오페이 테스트 결제 연동</b> (결제 준비 → 승인 → 취소·환불)</li>
-        <li>🔒 마지막 재고에 주문이 몰려도 <b>한 명씩 처리</b>되도록 상품 데이터 잠금(비관적 락)</li>
-        <li>🚚 주문 접수 → 상품 준비 → 배송 중 → 배송 완료, 정해진 순서로만 바뀌는 주문 상태</li>
-        <li>⭐ 배송 완료된 본인 주문에만 쓰는 사진 리뷰 · 별점 평균과 분포 · 정렬과 페이징</li>
-        <li>🛠 관리자 주문 관리 · 배송 상태 변경 · 리뷰 관리 · 대시보드</li>
-      </ul>
-      <table>
-        <tr>
-          <td align="center" width="50%"><img src="assets/screens/order-complete.jpg" alt="주문 완료 화면" /><br/><sub>카카오페이 결제 후 주문 완료</sub></td>
-          <td align="center" width="50%"><img src="assets/screens/admin-orders.jpg" alt="관리자 주문 관리 화면" /><br/><sub>관리자 주문 관리 · 대시보드</sub></td>
-        </tr>
-        <tr>
-          <td align="center"><img src="assets/screens/review-stats.jpg" alt="리뷰 별점 통계 화면" /><br/><sub>리뷰 별점 평균 · 분포 · 정렬</sub></td>
-          <td align="center"><img src="assets/screens/order-cancel.jpg" alt="주문 취소 화면" /><br/><sub>주문 취소 · 카카오페이 환불</sub></td>
-        </tr>
-      </table>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Java%2025-007396?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring%20Boot%204-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" />
-        <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-      <p align="center">
-        <a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="https://img.shields.io/badge/💻_코드_보기-2563EB?style=for-the-badge" /></a>
-        <a href="https://cdn.jsdelivr.net/gh/kim-seung-yeon-0/kim-seung-yeon-0@main/assets/SafePet-demo.mp4"><img src="https://img.shields.io/badge/▶_시연_영상-111827?style=for-the-badge" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="assets/safepet-logo.png" width="200" alt="SafePet 로고" /></a>
+
+### 🐾 [SafePet](https://github.com/kim-seung-yeon-0/SafePet)
+
+<sub>4인 팀 프로젝트 · 2026.10 ~ 2026.12 · <b>팀장 · 주문 / 결제 / 리뷰 담당</b></sub>
+
+반려동물의 알레르기 정보를 등록하면, **위험 성분이 든 상품을 장바구니와 주문 단계에서 미리 경고**해 주는 안심 펫 쇼핑몰
+
+<a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="assets/SafePet-demo.gif" width="100%" alt="SafePet 주문·결제·리뷰 시연" /></a>
+
+</div>
+
+- 🛒 주문서 작성 · 주문 생성 · 주문 내역과 상세 · 사유를 고르는 주문 취소
+- 💳 **카카오페이 테스트 결제 연동** (결제 준비 → 승인 → 취소·환불)
+- 🔒 마지막 재고에 주문이 몰려도 **한 명씩 처리**되도록 상품 데이터 잠금(비관적 락)
+- 🚚 주문 접수 → 상품 준비 → 배송 중 → 배송 완료, 정해진 순서로만 바뀌는 주문 상태
+- ⭐ 배송 완료된 본인 주문에만 쓰는 사진 리뷰 · 별점 평균과 분포 · 정렬과 페이징
+- 🛠 관리자 주문 관리 · 배송 상태 변경 · 리뷰 관리 · 대시보드
+
+| 카카오페이 결제 후 주문 완료 | 관리자 주문 관리 · 대시보드 |
+| :---: | :---: |
+| <img src="assets/screens/order-complete.jpg" width="380" alt="주문 완료 화면" /> | <img src="assets/screens/admin-orders.jpg" width="380" alt="관리자 주문 관리 화면" /> |
+| **리뷰 별점 평균 · 분포 · 정렬** | **주문 취소 · 카카오페이 환불** |
+| <img src="assets/screens/review-stats.jpg" width="380" alt="리뷰 별점 통계 화면" /> | <img src="assets/screens/order-cancel.jpg" width="380" alt="주문 취소 화면" /> |
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Java%2025-007396?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Boot%204-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" />
+<img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+
+<a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="https://img.shields.io/badge/💻_코드_보기-2563EB?style=for-the-badge" /></a>
+<a href="https://cdn.jsdelivr.net/gh/kim-seung-yeon-0/kim-seung-yeon-0@main/assets/SafePet-demo.mp4"><img src="https://img.shields.io/badge/▶_시연_영상-111827?style=for-the-badge" /></a>
+
+</div>
 
 ---
 
