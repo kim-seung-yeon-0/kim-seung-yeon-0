@@ -70,6 +70,7 @@
 <table>
   <tr>
     <td valign="top">
+      <p align="center"><a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="assets/safepet-logo.png" width="220" alt="SafePet 로고" /></a></p>
       <h3 align="center">🐾 <a href="https://github.com/kim-seung-yeon-0/SafePet">SafePet</a></h3>
       <p align="center"><sub>4인 팀 프로젝트 · 2026.10 ~ 2026.12 · <b>팀장 · 주문 / 결제 / 리뷰 담당</b></sub></p>
       <p align="center"><a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="assets/SafePet-demo.gif" width="720" alt="SafePet 주문·결제·리뷰 시연" /></a></p>
@@ -82,6 +83,16 @@
         <li>⭐ 배송 완료된 본인 주문에만 쓰는 사진 리뷰 · 별점 평균과 분포 · 정렬과 페이징</li>
         <li>🛠 관리자 주문 관리 · 배송 상태 변경 · 리뷰 관리 · 대시보드</li>
       </ul>
+      <table>
+        <tr>
+          <td align="center" width="50%"><img src="assets/screens/order-complete.jpg" alt="주문 완료 화면" /><br/><sub>카카오페이 결제 후 주문 완료</sub></td>
+          <td align="center" width="50%"><img src="assets/screens/admin-orders.jpg" alt="관리자 주문 관리 화면" /><br/><sub>관리자 주문 관리 · 대시보드</sub></td>
+        </tr>
+        <tr>
+          <td align="center"><img src="assets/screens/review-stats.jpg" alt="리뷰 별점 통계 화면" /><br/><sub>리뷰 별점 평균 · 분포 · 정렬</sub></td>
+          <td align="center"><img src="assets/screens/order-cancel.jpg" alt="주문 취소 화면" /><br/><sub>주문 취소 · 카카오페이 환불</sub></td>
+        </tr>
+      </table>
       <p align="center">
         <img src="https://img.shields.io/badge/Java%2025-007396?style=flat-square&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/Spring%20Boot%204-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
