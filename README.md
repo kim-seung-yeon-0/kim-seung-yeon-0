@@ -5,7 +5,7 @@
 **잘못된 주문이 생기지 않는 쇼핑몰을 고민하는 백엔드 개발자**
 
 <a href="mailto:tmddus053@naver.com"><img src="https://img.shields.io/badge/Email-tmddus053@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" alt="Email" /></a>
-<a href="https://app.notion.com/p/2-SafePet-41acf645579e81a38f03c55bafc1622b"><img src="https://img.shields.io/badge/Notion-SafePet_프로젝트_문서-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" /></a>
+<a href="https://bow-navy-db3.notion.site/2-SafePet-41acf645579e81a38f03c55bafc1622b"><img src="https://img.shields.io/badge/Notion-SafePet_프로젝트_문서-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" /></a>
 <a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="https://img.shields.io/badge/Project-SafePet-2563EB?style=flat-square&logo=github&logoColor=white" alt="SafePet" /></a>
 
 </div>
@@ -105,7 +105,7 @@
 
 <a href="https://github.com/kim-seung-yeon-0/SafePet"><img src="https://img.shields.io/badge/💻_코드_보기-2563EB?style=for-the-badge" /></a>
 <a href="https://cdn.jsdelivr.net/gh/kim-seung-yeon-0/kim-seung-yeon-0@main/assets/SafePet-demo.mp4"><img src="https://img.shields.io/badge/▶_시연_영상-111827?style=for-the-badge" /></a>
-<a href="https://app.notion.com/p/2-SafePet-41acf645579e81a38f03c55bafc1622b"><img src="https://img.shields.io/badge/📒_프로젝트_문서-000000?style=for-the-badge&logo=notion&logoColor=white" /></a>
+<a href="https://bow-navy-db3.notion.site/2-SafePet-41acf645579e81a38f03c55bafc1622b"><img src="https://img.shields.io/badge/📒_프로젝트_문서-000000?style=for-the-badge&logo=notion&logoColor=white" /></a>
 
 </div>
 
