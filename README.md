@@ -10,19 +10,19 @@
 
 <br/>
 
-## 📦 주문 접수 &nbsp;<sub>· 저는 이런 개발자예요</sub>
+## 소개
 
 > "주문하면 재고가 줄고, 취소하면 돌아오고, 배송이 끝나야 리뷰를 쓸 수 있다."
 > 당연해 보이는 이 흐름이 **어떤 상황에서도 어긋나지 않게** 만드는 일에 관심이 많습니다.
 
-- 🛒 **쇼핑의 마지막 단계**인 주문 · 결제 · 배송 · 리뷰를 직접 설계하고 구현했어요.
-- 🔒 "둘이 동시에 사면?", "환불이 실패하면?"처럼 **일이 꼬이는 순간**을 먼저 떠올려요.
-- 👥 4인 팀의 **팀장**으로 저장소를 만들고, 기능별 브랜치를 Pull Request로 합치며 충돌을 정리했어요.
-- 🔍 반도체 장비 QA로 일하며 버그의 원인을 코드에서 찾아낸 경험이 개발을 시작한 계기예요.
+- **쇼핑의 마지막 단계**인 주문 · 결제 · 배송 · 리뷰를 직접 설계하고 구현했어요.
+- "둘이 동시에 사면?", "환불이 실패하면?"처럼 **일이 꼬이는 순간**을 먼저 떠올려요.
+- 4인 팀의 **팀장**으로 저장소를 만들고, 기능별 브랜치를 Pull Request로 합치며 충돌을 정리했어요.
+- 반도체 장비 QA로 일하며 버그의 원인을 코드에서 찾아낸 경험이 개발을 시작한 계기예요.
 
 <br/>
 
-## 💳 결제 수단 &nbsp;<sub>· 제가 쓰는 기술</sub>
+## 기술
 
 <p>
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -37,16 +37,13 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/KakaoPay%20API-FFCD00?style=flat-square&logo=kakao&logoColor=black" />
-  <img src="https://img.shields.io/badge/Kakao%20우편번호·지도-FFCD00?style=flat-square&logo=kakao&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
 
-<sub>큰 배지는 주력, 작은 배지는 프로젝트에서 함께 써 본 기술이에요.</sub>
+<br/>
 
-<br/><br/>
-
-## 🚚 배송 중 &nbsp;<sub>· 만든 것</sub>
+## 프로젝트
 
 <div align="center">
 
@@ -66,12 +63,6 @@
 
 </div>
 
-**제가 맡은 흐름**
-
-| 🧾 주문서 작성 | ➜ | 💳 카카오페이 결제 | ➜ | 🚚 배송 상태 변경 | ➜ | ⭐ 리뷰 작성 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 재고 잠금<br/>금액 서버 재계산 | | 결제 대기 → 승인<br/>실패 시 재고 복구 | | 한 단계씩만<br/>순서대로 변경 | | 배송 완료 후<br/>본인 주문만 |
-
 | 결제 후 주문 완료 | 관리자 주문 관리 · 대시보드 |
 | :---: | :---: |
 | <img src="assets/screens/order-complete.jpg" width="380" alt="주문 완료 화면" /> | <img src="assets/screens/admin-orders.jpg" width="380" alt="관리자 주문 관리 화면" /> |
@@ -80,7 +71,7 @@
 
 <br/>
 
-## ⭐ 리뷰 작성 &nbsp;<sub>· 만들면서 스스로에게 던진 질문</sub>
+## 고민한 것
 
 <details open>
 <summary><b>Q. 마지막 재고 1개를 두 사람이 동시에 사면?</b></summary>
@@ -121,10 +112,9 @@
 
 <br/>
 
-## 📮 다음 주문을 준비 중이에요
+## 지금 하고 있는 것
 
-- 📚 AI활용 풀스택 부트캠프 수강 중 (2026.07 ~ 2027.02)
-- 📝 정보처리기사 실기 준비 중
-- 💼 Java · Spring 백엔드 신입으로 **2027년 1월부터 지원 예정**이에요
+- AI활용 풀스택 부트캠프 수강 중 (2026.07 ~ 2027.02)
+- 정보처리기사 실기 준비 중
+- Java · Spring 백엔드 신입으로 **2027년 1월부터 지원 예정**이에요
 
-<p align="center"><sub>🐾 &nbsp;끝까지 읽어 주셔서 감사합니다 &nbsp;·&nbsp; <a href="mailto:tmddus053@naver.com">tmddus053@naver.com</a></sub></p>
